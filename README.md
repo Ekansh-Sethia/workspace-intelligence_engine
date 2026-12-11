@@ -123,7 +123,7 @@ Make sure you have [Docker](https://docs.docker.com/get-docker/) and [Docker Com
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/contextiq.git
+   git clone https://github.com/Ekansh-Sethia/contextiq.git
    cd contextiq
    ```
 
